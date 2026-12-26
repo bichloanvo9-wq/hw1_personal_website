@@ -95,16 +95,11 @@ const projectData = {
         <li><strong>Results:</strong> Macro-F1 of 0.84 on 4,328 general texts and 0.91 on 300 held-out disaster messages. The disaster messages are generated, so real ones will be harder. The model reads English only.</li>
       </ul>
 
-      <p style="color:#334155; margin: 0 0 6px;"><strong>3. Poster: a story built on a saying heard in Taiwan</strong></p>
-      <div style="margin: 8px 0 10px; padding: 12px 16px; border-left: 4px solid #e8742c; background: #fff8f1; border-radius: 4px;">
-        <div style="font-size:20px; font-weight:700; color:#1b242f;">\u4e0d\u6015\u4e00\u842c\uff0c\u53ea\u6015\u842c\u4e00</div>
-        <div style="font-size:13px; color:#555; margin-top:4px;">"Don't fear the ten thousand, fear the one in ten thousand." In other words, better safe than sorry.</div>
-      </div>
-      <ul style="padding-left:20px; color:#555; line-height:1.7;">
-        <li><strong>The wordplay:</strong> Swapping \u4e00\u842c (ten thousand) gives \u842c\u4e00 (just in case). The poster turns this into "10,000 great memories... but 1 unexpected moment."</li>
-        <li><strong>Two halves:</strong> The sunny top shows "I feel good" and the stormy bottom shows "I need help", the two sides of the app.</li>
-        <li><strong>One guide:</strong> Captain Cat appears in both halves, then leads into a diagram of how the app uses Generative AI.</li>
-      </ul>
+      <p style="color:#334155; margin: 0 0 6px;"><strong>3. Poster: ten thousand good days, and one that changes everything</strong></p>
+      <div style="margin: 10px 0 14px; padding: 14px 18px; border-left: 4px solid #e8742c; background: #fff8f1; border-radius: 4px; font-size:22px; font-weight:700; color:#1b242f; letter-spacing:1px;">\u4e0d\u6015\u4e00\u842c\uff0c\u53ea\u6015\u842c\u4e00</div>
+      <p style="color:#555; line-height:1.8; margin-bottom:10px;">People in Taiwan have a saying for the day nobody sees coming. I heard a whole story in those eight characters, so I built the poster around them.</p>
+      <p style="color:#555; line-height:1.8; margin-bottom:10px;">It opens in sunshine: city lights, a night market, a mountain trail, ten thousand memories waiting to be made. Then the sky darkens, the building shakes, and one moment is all it takes.</p>
+      <p style="color:#555; line-height:1.8; margin-bottom:10px;">Captain Cat is there for both. On the bright days, the little captain asks where you want to go. On the dark one, the same voice says: <em>"Stay calm. I'm here. Let's go step by step."</em></p>
       <p style="color:#64748b; font-size:12px; margin-top:12px;">Student prototype, not an official warning service. In an emergency in Taiwan, call 119.</p>
     `
   },
