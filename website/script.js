@@ -97,7 +97,7 @@ const projectData = {
 
       <p style="color:#334155; margin: 0 0 6px;"><strong>3. Poster: ten thousand good days, and one that changes everything</strong></p>
       <div style="margin: 10px 0 14px; padding: 14px 18px; border-left: 4px solid #e8742c; background: #fff8f1; border-radius: 4px; font-size:22px; font-weight:700; color:#1b242f; letter-spacing:1px;">\u4e0d\u6015\u4e00\u842c\uff0c\u53ea\u6015\u842c\u4e00</div>
-      <p style="color:#555; line-height:1.8; margin-bottom:10px;">People in Taiwan have a saying for the day nobody sees coming. I heard a whole story in those eight characters, so I built the poster around them.</p>
+      <p style="color:#555; line-height:1.8; margin-bottom:10px;">This is what people in Taiwan say to remind each other to be careful, even when everything seems fine. It inspired my poster.</p>
       <p style="color:#555; line-height:1.8; margin-bottom:10px;">It opens in sunshine: city lights, a night market, a mountain trail, ten thousand memories waiting to be made. Then the sky darkens, the building shakes, and one moment is all it takes.</p>
       <p style="color:#555; line-height:1.8; margin-bottom:10px;">Captain Cat is there for both. On the bright days, the little captain asks where you want to go. On the dark one, the same voice says: <em>"Stay calm. I'm here. Let's go step by step."</em></p>
       <p style="color:#64748b; font-size:12px; margin-top:12px;">Student prototype, not an official warning service. In an emergency in Taiwan, call 119.</p>
