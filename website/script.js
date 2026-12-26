@@ -77,11 +77,33 @@ const projectData = {
       <p style="color:#555; margin-bottom:12px; line-height:1.7;">
         SafeReady Taiwan is a web app for residents and visitors. Its guide, Captain Cat, helps plan the day in normal times and points users to safety steps, emergency contacts and shelters when something goes wrong.
       </p>
-      <h5 style="color:#00a78e; margin: 15px 0 6px; font-weight:700;">My Contribution:</h5>
+      <h5 style="color:#00a78e; margin: 18px 0 8px; font-weight:700;">My Contribution</h5>
+
+      <p style="color:#334155; margin: 0 0 6px;"><strong>1. "I feel good" branch: the everyday travel companion</strong></p>
+      <ul style="padding-left:20px; color:#555; line-height:1.7; margin-bottom:14px;">
+        <li><strong>Captain Cat chatbot:</strong> Understands several wishes in one message, such as "beach, then Indonesian food", and turns them into a day plan. Built for English, Traditional Chinese and Vietnamese.</li>
+        <li><strong>Real places only:</strong> Suggestions come from 5,790 attractions and 4,530 restaurants in Taiwan Tourism Administration open data, plus 205 MICHELIN Guide places. Places are picked from this data, not made up by the AI.</li>
+        <li><strong>Trip tools:</strong> Weather with rain warnings for outdoor plans, 75 recommended spots with photos, food nearby, and a guide to metro, bus, YouBike and trains.</li>
+        <li><strong>Safety switch:</strong> If a message sounds dangerous, Captain Cat moves the user to "I need help".</li>
+      </ul>
+
+      <p style="color:#334155; margin: 0 0 6px;"><strong>2. Emotion model: how the user feels, not only what they say</strong></p>
+      <ul style="padding-left:20px; color:#555; line-height:1.7; margin-bottom:14px;">
+        <li><strong>Five emotions:</strong> Calm, Anger, Sadness, Anxiety and Panic.</li>
+        <li><strong>Training data:</strong> GoEmotions, dair-ai and Mental Health datasets, plus 1,200 AI-generated disaster chat messages.</li>
+        <li><strong>Models compared:</strong> RoBERTa and XLM-RoBERTa, each with and without extra pretraining on disaster tweets. I chose the base RoBERTa: it scored as well or better, and is lighter and simpler to train.</li>
+        <li><strong>Results:</strong> Macro-F1 of 0.84 on 4,328 general texts and 0.91 on 300 held-out disaster messages. The disaster messages are generated, so real ones will be harder. The model reads English only.</li>
+      </ul>
+
+      <p style="color:#334155; margin: 0 0 6px;"><strong>3. Poster: a story built on a saying heard in Taiwan</strong></p>
+      <div style="margin: 8px 0 10px; padding: 12px 16px; border-left: 4px solid #e8742c; background: #fff8f1; border-radius: 4px;">
+        <div style="font-size:20px; font-weight:700; color:#1b242f;">\u4e0d\u6015\u4e00\u842c\uff0c\u53ea\u6015\u842c\u4e00</div>
+        <div style="font-size:13px; color:#555; margin-top:4px;">"Don't fear the ten thousand, fear the one in ten thousand." In other words, better safe than sorry.</div>
+      </div>
       <ul style="padding-left:20px; color:#555; line-height:1.7;">
-        <li><strong>"I feel good" branch:</strong> The travel side of the app, built on Taiwan Tourism Administration open data.</li>
-        <li><strong>Emotion model:</strong> A fine-tuned RoBERTa classifier.</li>
-        <li><strong>Poster:</strong> Design and layout.</li>
+        <li><strong>The wordplay:</strong> Swapping \u4e00\u842c (ten thousand) gives \u842c\u4e00 (just in case). The poster turns this into "10,000 great memories... but 1 unexpected moment."</li>
+        <li><strong>Two halves:</strong> The sunny top shows "I feel good" and the stormy bottom shows "I need help", the two sides of the app.</li>
+        <li><strong>One guide:</strong> Captain Cat appears in both halves, then leads into a diagram of how the app uses Generative AI.</li>
       </ul>
       <p style="color:#64748b; font-size:12px; margin-top:12px;">Student prototype, not an official warning service. In an emergency in Taiwan, call 119.</p>
     `
