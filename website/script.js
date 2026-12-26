@@ -54,6 +54,38 @@ function initPortfolioTabs() {
 
 // 3. Project Details Modal
 const projectData = {
+  safeReady: {
+    title: "SafeReady Taiwan: Travel Companion & Emergency Guide",
+    subtitle: "Generative AI Final Project \u00b7 Team 10 \u00b7 Chang Gung University",
+    badge: "Poster & Demo",
+    content: `
+      <h5 style="color:#00a78e; margin: 0 0 8px; font-weight:700;"><i class="fas fa-play-circle"></i> Demo Video</h5>
+      <div style="margin: 0 0 18px; border-radius: 6px; overflow: hidden; background: #000; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+        <video controls style="width: 100%; max-height: 380px; display: block;" preload="metadata">
+          <source src="assets/safeready_demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <h5 style="color:#00a78e; margin: 0 0 8px; font-weight:700;"><i class="fas fa-image"></i> Project Poster</h5>
+      <a href="assets/safeready_poster.pdf" target="_blank" rel="noopener" style="display:block; border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden;">
+        <img src="assets/safeready_poster.jpg" alt="SafeReady Taiwan poster, opens the full PDF">
+      </a>
+      <p style="margin: 12px 0 18px; font-weight:700;">
+        <a href="assets/safeready_poster.pdf" target="_blank" rel="noopener" style="color:#00a78e; margin-right:18px;"><i class="fas fa-file-pdf"></i> Open poster (PDF)</a>
+        <a href="https://safeready-taiwan.onrender.com/" target="_blank" rel="noopener" style="color:#00a78e;"><i class="fas fa-external-link-alt"></i> Open live app</a>
+      </p>
+      <p style="color:#555; margin-bottom:12px; line-height:1.7;">
+        SafeReady Taiwan is a web app for residents and visitors. Its guide, Captain Cat, helps plan the day in normal times and points users to safety steps, emergency contacts and shelters when something goes wrong.
+      </p>
+      <h5 style="color:#00a78e; margin: 15px 0 6px; font-weight:700;">My Contribution:</h5>
+      <ul style="padding-left:20px; color:#555; line-height:1.7;">
+        <li><strong>"I feel good" branch:</strong> The travel side of the app, built on Taiwan Tourism Administration open data.</li>
+        <li><strong>Emotion model:</strong> A fine-tuned RoBERTa classifier.</li>
+        <li><strong>Poster:</strong> Design and layout.</li>
+      </ul>
+      <p style="color:#64748b; font-size:12px; margin-top:12px;">Student prototype, not an official warning service. In an emergency in Taiwan, call 119.</p>
+    `
+  },
   thesis: {
     title: "Master's Thesis: Multi-Modal Corporate Bankruptcy Prediction",
     subtitle: "Chang Gung University · Department of Information Management",
